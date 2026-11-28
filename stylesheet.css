@@ -1,18 +1,19 @@
 /* Root variables for color scheme */
 :root {
     --primary-color: #4CAF50;
-    --secondary-color: #f1f1f1;
+    --secondary-color: ivory;
     --text-color: #333;
-    --bg-color: darkgreen;
+    --tetiary-color: #bbb;
+    --bg-color: seagreen;
     --color-accent: #ff000000;
     --color-surface: white;
-    --color-surface-variant: orange;
+    --color-surface-variant: tomato;
 }
 /*General stylings for all five (5) pages*/
 body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
-    padding: 20px;
+    padding: 0;
 }
 header {
     display: flex;
@@ -31,9 +32,14 @@ footer {
     background-color: var(--secondary-color);
     justify-content: center;
     text-align: center;
-    border-top: 1px solid var(--text-color);
+    color: var(--tetiary-color);
+    border-top: 1px solid var(--tetiary-color);
 }
 .trail {
+    color: var(--bg-color);
+}
+.trail a {
+    text-decoration: none;
     color: var(--bg-color);
 }
 nav a {
@@ -46,7 +52,10 @@ nav {
     border-radius: 30px;
     padding: 5px;
 }
-nav a:hover {
+nav a:visited {
+    color: var(--text-color);
+}
+nav a:active {
     border: 1px solid var(--color-surface);
     border-radius: 30px;
     padding: 8px;
@@ -178,8 +187,9 @@ nav a:hover {
     background: var(--color-surface);
     border: 1px solid var(--secondary-color);
     border-radius: 18px;
+    margin-top: 10px;
     padding: 10px;
-    width: 170px;
+    width: 21%;
 }
 .level {
     color: var(--color-surface);
@@ -199,10 +209,10 @@ aside {
     border: 1px solid var(--secondary-color);
     border-radius: 18px;
     padding: 10px;
-    margin-top: -45px;
+    margin-top: -50px;
     margin-left: 10px;
     height: 220px;
-    width: 265px;
+    width: 26%;
 }
 aside a {
     color: var(--primary-color);
@@ -218,7 +228,7 @@ aside a {
     border: 1px solid var(--secondary-color);
     border-radius: 18px;
     padding: 10px;
-    width: 275px;
+    width: 31%;
     margin-top: 50px;
 }
 .slash {
@@ -242,13 +252,6 @@ aside a {
     color: var(--color-surface);
     border-radius: 6px;
     border: 1px solid var(--color-surface);
-}
-.code p {
-    margin-left: 10px;
-    font-size: 11px;
-}
-.code code {
-    margin-left: 10px;
 }
 .glossary {
     column-count: 2;
@@ -289,11 +292,12 @@ address a {
 /* General Styling for compare */
 table, th, td {
     border-collapse: collapse;
-    width: 800px;
+    width: 1190px;
     text-align: start;
 }
 thead {
     background-color: var(--bg-color);
+    color: var(--color-surface);
 }
 .row-2 th:nth-child(3) {
     border-top: 1.5px solid var(--secondary-color);
@@ -313,12 +317,12 @@ tfoot {
 }
 .membership {
     display: flex;
-    gap: 20px;
+    gap: 30px;
 }
 .day {
     border: 1px solid var(--secondary-color);
     background: var(--color-surface);
-    width: 230px;
+    width: 30%;
     height: 270px;
     border-radius: 15px;
     padding: 10px;
@@ -342,11 +346,13 @@ tfoot {
 .day button {
     background: var(--color-surface-variant);
     color: var(--color-surface);
+    border: none;
     border-radius: 20px;
     padding: 5px;
 }
-.member:hover {
-    transform: scale(1.1);
+.day:hover {
+    border: 1px solid var(--bg-color);
+    transform: scale(1.11);
     transition: 0.4s;
 }
 /* General styling for gallery */
@@ -361,12 +367,12 @@ tfoot {
 }
 .small-img {
     height: 150px;
-    width: 200px;
+    width: 285px;
     border-radius: 10px;
 }
 .big-img {
     height: 300px;
-    width: 410px;
+    width: 585px;
     border-radius: 15px;
 }
 .gallery:last-child {
@@ -425,7 +431,7 @@ progress {
     color: var(--color-surface);
 }
 /* Mobile view first */
-@media screen and (max-width: 576px) {
+@media screen and (max-width: 480px) {
     nav {
         flex-wrap: wrap;
         flex-direction: column;
@@ -442,17 +448,54 @@ progress {
     .membership {
         flex-direction: column;
     }
-    table {
+    table, th, td {
         width: auto;
     }
     .gallery {
         flex-direction: column;
     }
+    .small-img {
+        width: 170px;
+    }
+    .big-img {
+        width: 350px;
+    }
     .property-3 {
         flex-direction: column;
     }
     textarea {
-        width: 200px;
+        width: 250px;
         height: 300px;
+    }
+}
+@media screen and (max-width: 768px) {
+    
+    .hike-cards, .testimonial-cards {
+        flex-direction: column;
+    }
+    aside {
+        margin-top: 0;
+    }
+    table, th, td {
+        width: auto;
+    }
+    .membership {
+        flex-direction: column;
+    }
+    .gallery {
+        flex-direction: column;
+    }
+    .small-img {
+        width: 200px;
+    }
+    .big-img {
+        width: 450px;
+    }
+    .property-3 {
+        flex-direction: column;
+    }
+    textarea {
+        width: 230px;
+        height: 200px;
     }
 }
