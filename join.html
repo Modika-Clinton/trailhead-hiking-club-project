@@ -19,24 +19,34 @@
             <a href="guide.html">Guide</a>
             <a href="compare.html">Compare</a>
             <a href="gallery.html">Gallery</a>
-            <a href="join.html">Join</a>
+            <a href="join.html" aria-current="page">Join</a>
         </nav>
     </header>
     <main>
         <h2>Join the club</h2>
-        <form action="submit_form.php" method="post">
+        <form action="submit_form.php" 
+        enctype="multipart/form-data" method="post">
             <label for="fname">Full name:</label>
             <br>
             <input type="text" id="fname" name="fname"
-            placeholder="Ava Stone" required><br><br>
+            placeholder="Ava Stone" required
+            aria-required="true"
+            aria-describedby="fname-error"
+            aria-invalid="false">
+            <small id="fname-error" class="error">
+                Please enter a valid name, for example Ava Stone
+            </small><br><br>
 
             <label for="email">Email:</label><br>
             <input type="email" id="email" name="email"
-            placeholder="ava@example.com" required><br>
-            <span class="hint">
+            placeholder="ava@example.com" required
+            aria-required="true"
+            aria-describedby="email-error"
+            aria-invalid="false">
+            <small id="email-error" class="error">
                 Enter a valid email address,
                 for example ava@example.com.
-            </span>
+            </small>
             <br><br>
 
             <label for="level">Experience</label><br>

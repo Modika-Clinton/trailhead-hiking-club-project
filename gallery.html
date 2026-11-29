@@ -18,7 +18,7 @@
             <a href="index.html">Home</a>
             <a href="guide.html">Guide</a>
             <a href="compare.html">Compare</a>
-            <a href="gallery.html">Gallery</a>
+            <a href="gallery.html" aria-current="page">Gallery</a>
             <a href="join.html">Join</a>
         </nav>
     </header>
@@ -28,16 +28,19 @@
             <div class="property-1">
                 <div>
                     <img src="media folder\australia.jpg" class="big-img"
-                    alt="Hiking forest in Australia" loading="lazy">
+                    alt="Hiking forest in Australia" loading="lazy"
+                    fetchpriority="high">
                 </div>
                 <div class="property-2">
                     <div>
                         <img src="media folder\queensland.jpg" class="small-img"
-                        alt="Hiking in Queensland, Australia" loading="lazy">
+                        alt="Hiking in Queensland, Australia" loading="lazy"
+                        fetchpriority="high">
                     </div>
                     <div>
                         <img src="media folder\holly.jpg" class="small-img"
-                        alt="A hiker on a trail in queensland, Australia" loading="lazy">
+                        alt="A hiker on a trail in queensland, Australia" 
+                        fetchpriority="high" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -45,37 +48,36 @@
                 <div class="property-2">
                     <div>
                         <img src="media folder\sebastien.jpg" class="small-img"
-                        alt="A hiker on a mountain trail" loading="lazy">
+                        alt="A hiker on a mountain trail" loading="lazy"
+                        fetchpriority="high">
                     </div>
                     <div>
                         <img src="media folder\justin-buisson.jpg" class="small-img"
-                        alt="Family hikers on a trail in the forest" loading="lazy">
+                        alt="Family hikers on a trail in the forest" loading="lazy"
+                        fetchpriority="high">
                     </div>
                 </div>
                 <div>
                     <img src="media folder\dmitrii.jpg" class="big-img"
-                    alt="A hiker on a trail on a mountainous terrain" loading="lazy">
+                    alt="A hiker on a trail on a mountainous terrain" 
+                    fetchpriority="high" loading="lazy">
                 </div>
             </div>
         </div>
-        <div class="property-3">
+        <div class="video-wrap">
             <div>
-                <iframe width="500" height="300" 
-                    src="media folder\hiking-vid.mp4" 
-                    frameborder="0" allow="accelerometer; 
-                    autoplay; clipboard-write; 
-                    encrypted-media; gyroscope; picture-in-picture; 
-                    web-share" allowfullscreen>
-                </iframe>
+                <video id="hikingvid" controls>
+                   <source src="media folder\hiking-vid.mp4"
+                    type="video/mp4" allowfullscreen
+                    allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; 
+                    gyroscope; picture-in-picture; web-share" >  
+                </video>
             </div>
-            <div class="property-4">
+            <div class="video-info">
                 <h5>Audio: Trail sounds</h5>
-                <audio  controls>
-                    <source src="media folder\whatsapp-audio.m4a" 
-                    type="audio/mpeg">
-                    Your browser does not support the audio element.
-                </audio>
-                <p>Birdsong from Birch Wood, 0:59</p>
+                <progress value="42" max="100"></progress>
+                <p>Birdsong from Birch Wood, 0.42</p>
             </div>
         </div>
     </main>
