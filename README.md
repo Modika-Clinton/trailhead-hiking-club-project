@@ -72,3 +72,36 @@ trailhead-hiking-club/
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+* The section below details the HTML roadmap and the areas applied in the project.
+________________________________________________________________________________________________________
+|*Basic tags*: !DOCTYPE, html, body, head and meta   | Used in the build up phase of all 5 pages       |
+|____________________________________________________|_________________________________________________|
+|*Textual tags*: h1 to h5, title, p, hr and br, links| used in hero section, head of all 5 pages for   |
+| mark, sub, sup b / strong, i and em                | links, hr line at footer, mark for quote, br for|
+|                                                    | spacing in forms, sup & sub for blockquote at   |
+|                                                    | guide.html                                      |
+|____________________________________________________|_________________________________________________|
+|*Grouping tags*: div and span                       | used in code, glossary, changelog, next hikes,  |
+|                                                    | testimonials, membership cards, gallery.        |
+|____________________________________________________|_________________________________________________|
+|*Standard attributes*: id and class, data attributes| used in the trailhead, hero section, hike cards |
+|                                                    | testimonial cards, guide, quote, glossary,      |
+|                                                    | changelog membership cards, gallery and form    |
+|____________________________________________________|_________________________________________________|
+|*Table tags*                                        | used in compare trails.                         |
+|____________________________________________________|_________________________________________________|
+|*List and types*: ordered & unordered list and      | used in next hikes, trail guide, membership     |
+| nested list                                        | cards                                           |
+|____________________________________________________|_________________________________________________|
+|*Forms*: Labels & inputs, file uploads & validation | used in join.html                               |
+|____________________________________________________|_________________________________________________|
+|*Highliting changes*: del, s, & ins                 | used in trail guides                            |
+|____________________________________________________|_________________________________________________|
+|*Quotation/Citation*: abbr, cite, dfn, address, q,  | used in falcon trail guide                      |
+|____________________________________________________|_________________________________________________|
+|*Layoute tags*: header, nav, main, section, aside,  | used in homepage that is index.html, all 5 pages|
+| footer and article                                 |for nav, main, header, footer.                   |
+|____________________________________________________|_________________________________________________|
+|*Embeded media*: img, video                         | used in gallery.html                            |
+|____________________________________________________|_________________________________________________|
