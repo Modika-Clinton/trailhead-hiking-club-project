@@ -62,7 +62,7 @@ nav a[aria-current="page"] {
     height: 255px;
     overflow: hidden;
     border-radius: 18px;
-
+    z-index: 1;
     background: linear-gradient(
         to bottom,
         #91c4d0,
@@ -181,6 +181,7 @@ nav a[aria-current="page"] {
     margin-top: 10px;
     padding: 10px;
     width: 21%;
+    z-index: 1;
 }
 .level {
     color: var(--color-surface);
@@ -195,6 +196,10 @@ nav a[aria-current="page"] {
 .card a {
     color: var(--primary-color);
 }
+button a {
+    text-decoration: none;
+    color: var(--color-surface);
+}   
 aside {
     background: var(--color-surface);
     border: 1px solid var(--secondary-color);
@@ -204,6 +209,7 @@ aside {
     margin-left: 10px;
     height: 220px;
     width: 26%;
+    z-index: 1;
 }
 aside a {
     color: var(--primary-color);
@@ -221,6 +227,7 @@ aside a {
     padding: 10px;
     width: 31%;
     margin-top: 50px;
+    z-index: 1;
 }
 .slash {
     color: var(--color-surface-variant);
@@ -318,6 +325,7 @@ tfoot {
     height: 270px;
     border-radius: 15px;
     padding: 10px;
+    z-index: 1;
     transition: 0.4s;
 }
 .day .price {
@@ -549,4 +557,17 @@ video {
     width: 750px;
     height: 300px;
 }
+}
+@media screen and (min-width: 1440px) {
+    table, th, td {
+        width: 1220px;
+    }
+    .small-img {
+    height: 190px;
+    width: 350px;
+}
+.big-img {
+    height: 390px;
+    width: 675px;
+}   
 }
